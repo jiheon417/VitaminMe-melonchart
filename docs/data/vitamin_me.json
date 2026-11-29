@@ -7033,5 +7033,10 @@
 "ts": "2026-11-29T16:00+09:00",
 "rank": null,
 "freeze": false
+},
+{
+"ts": "2026-11-30T01:00+09:00",
+"rank": null,
+"freeze": true
 }
 ]
