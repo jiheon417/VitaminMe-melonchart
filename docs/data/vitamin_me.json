@@ -7108,5 +7108,10 @@
 "ts": "2026-12-06T16:00+09:00",
 "rank": null,
 "freeze": false
+},
+{
+"ts": "2026-12-07T01:00+09:00",
+"rank": null,
+"freeze": true
 }
 ]
