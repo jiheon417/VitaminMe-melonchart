@@ -7343,5 +7343,10 @@
 "ts": "2026-12-25T00:00+09:00",
 "rank": null,
 "freeze": false
+},
+{
+"ts": "2026-12-25T05:00+09:00",
+"rank": null,
+"freeze": false
 }
 ]
